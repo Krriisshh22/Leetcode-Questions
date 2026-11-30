@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0055-jump-game) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0049-group-anagrams) |
 | [0147-insertion-sort-list](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0169-majority-element) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0125-valid-palindrome) |
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0160-intersection-of-two-linked-lists) |
