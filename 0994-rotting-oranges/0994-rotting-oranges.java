@@ -13,14 +13,12 @@ class Solution {
         int m = grid.length;
         int n = grid[0].length;
         Queue<Pair> q = new LinkedList<>();
-        boolean vis[][] = new boolean[m][n];
         int ans = 0;
 
         for (int i =0; i<m; i++){
             for(int j=0; j<n; j++){
                 if (grid[i][j] == 2){
                     q.add(new Pair(i, j, 0));
-                    vis[i][j] = true;
                 }
             }
         }
@@ -37,9 +35,9 @@ class Solution {
                 int nrow = row+DROW[i];
                 int ncol = col+DCOL[i];
 
-                if (nrow >=0 && nrow < m && ncol >= 0 && ncol < n && grid[nrow][ncol] == 1 && !vis[nrow][ncol]){
-                    vis[nrow][ncol] = true;
+                if (nrow >=0 && nrow < m && ncol >= 0 && ncol < n && grid[nrow][ncol] == 1){
                     q.add(new Pair(nrow, ncol, t+1));
+                    grid[nrow][ncol] =2;
                 }
             }
         }
@@ -47,7 +45,7 @@ class Solution {
 
         for (int i =0; i<m; i++){
             for(int j=0; j<n; j++){
-                if (grid[i][j] == 1 && !vis[i][j]){
+                if (grid[i][j] == 1){
                     return -1;
                 }
             }
