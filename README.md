@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1020-number-of-enclaves](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1267-count-servers-that-communicate) |
 | [1331-rank-transform-of-an-array](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -322,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1267-count-servers-that-communicate) |
 ## Simulation
 |  |
@@ -561,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0797-all-paths-from-source-to-target) |
+| [1020-number-of-enclaves](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
@@ -603,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0797-all-paths-from-source-to-target) |
 | [0994-rotting-oranges](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1267-count-servers-that-communicate) |
 ## DP on Trees
 |  |
@@ -649,6 +653,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0785-is-graph-bipartite) |
+| [1020-number-of-enclaves](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1267-count-servers-that-communicate) |
 ## Iterator
 |  |
