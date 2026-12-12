@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0283-move-zeroes) |
+| [0322-coin-change](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0435-non-overlapping-intervals](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0435-non-overlapping-intervals) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0119-pascals-triangle-ii) |
 | [0264-ugly-number-ii](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0264-ugly-number-ii) |
+| [0322-coin-change](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0518-coin-change-ii) |
@@ -602,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0210-course-schedule-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0301-remove-invalid-parentheses) |
+| [0322-coin-change](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0785-is-graph-bipartite) |
@@ -706,9 +709,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
