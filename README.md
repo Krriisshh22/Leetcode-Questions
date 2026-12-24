@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0342-power-of-four) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -784,6 +785,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
