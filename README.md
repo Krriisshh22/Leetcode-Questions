@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2210-count-hills-and-valleys-in-an-array](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/2778-sum-of-squares-of-special-elements) |
