@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1903-largest-odd-number-in-string](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1922-count-good-numbers) |
 | [2409-count-days-spent-together](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/2409-count-days-spent-together) |
 | [2469-convert-the-temperature](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/2469-convert-the-temperature) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
@@ -440,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/1922-count-good-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Krriisshh22/Leetcode-Questions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Merge Sort
 |  |
